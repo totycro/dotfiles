@@ -1,0 +1,7 @@
+[Desktop Entry]
+Exec=/home/totycro/bin/dispatch_to_some_player.sh vol -4
+Name=
+NoDisplay=true
+StartupNotify=false
+Type=Application
+X-KDE-GlobalAccel-CommandShortcut=true

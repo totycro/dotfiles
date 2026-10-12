@@ -235,7 +235,7 @@ Sleep=Sleep,Sleep,Suspend
 Toggle Keyboard Backlight=Keyboard Light On/Off,Keyboard Light On/Off,Toggle Keyboard Backlight
 Turn Off Screen=none,none,Turn Off Screen
 _k_friendly_name=Power Management
-powerProfile=Battery\tMeta+B,Battery\tMeta+B,Switch Power Profile
+powerProfile=Battery,Battery\tMeta+B,Switch Power Profile
 
 [plasmashell]
 Slideshow Wallpaper Next Image=none,none,Next Wallpaper Image
@@ -265,7 +265,7 @@ previous activity=Meta+Shift+A,none,Walk through activities (Reverse)
 repeat_action=none,none,Manually Invoke Action on Current Clipboard
 show dashboard=Ctrl+F12,Ctrl+F12,Show Desktop
 show-barcode=none,none,Show Barcode…
-show-on-mouse-pos=Meta+V,Meta+V,Show Clipboard Items at Mouse Position
+show-on-mouse-pos=none,Meta+V,Show Clipboard Items at Mouse Position
 switch to next activity=none,none,Switch to Next Activity
 switch to previous activity=none,none,Switch to Previous Activity
 toggle do not disturb=none,none,Toggle do not disturb
@@ -273,8 +273,29 @@ toggle do not disturb=none,none,Toggle do not disturb
 [services][kitty.desktop]
 _launch=Alt+Space
 
-[services][net.local.mpc-2.desktop]
-_launch=Alt+Shift+Q
+[services][net.local.dispatch_to_some_player.sh-2.desktop]
+_launch=Alt+Shift+X
+
+[services][net.local.dispatch_to_some_player.sh-3.desktop]
+_launch=Alt+Shift+Y
+
+[services][net.local.dispatch_to_some_player.sh-4.desktop]
+_launch=Meta+C
+
+[services][net.local.dispatch_to_some_player.sh-5.desktop]
+_launch=Meta+X
+
+[services][net.local.dispatch_to_some_player.sh-6.desktop]
+_launch=Meta+V
+
+[services][net.local.dispatch_to_some_player.sh-7.desktop]
+_launch=Meta+B
+
+[services][net.local.dispatch_to_some_player.sh-8.desktop]
+_launch=Alt+Shift+Z
+
+[services][net.local.dispatch_to_some_player.sh.desktop]
+_launch=none
 
 [services][net.local.mpc-3.desktop]
 _launch=Alt+Shift+A
@@ -284,9 +305,6 @@ _launch=Alt+Shift+W
 
 [services][net.local.mpc-5.desktop]
 _launch=Alt+Shift+S
-
-[services][net.local.mpc.desktop]
-_launch=Alt+Shift+Z
 
 [services][org.kde.krunner.desktop]
 _launch=Search\tAlt+F2
