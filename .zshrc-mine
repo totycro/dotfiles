@@ -21,7 +21,7 @@ alias gpu="if ! ssh-add -l &>/dev/null ; then eval \$(ssh-agent) ; ssh-add ; fi;
 alias gf="if ! ssh-add -l &>/dev/null ; then eval \$(ssh-agent) ; ssh-add ; fi; git fetch -p"
 alias gfp="if ! ssh-add -l &>/dev/null ; then eval \$(ssh-agent) ; ssh-add ; fi; git fetch -p"
 
-alias aivm="(cd ~/git/llm && vagrant ssh)"
+alias aivm="(cd ~/git && vagrant ssh)"
 
 function kb-cycle() {
     set -x
