@@ -1,41 +1,41 @@
 [user]
-    name = Bernhard Mallinger
-	email = b.mallinger@gmx.at
+	name = Bernhard Mallinger
 
+[include]
+	path = ~/.gitconfig.local
 
 [diff "sqlite"]
 	textconv = sqlite3dump
 
 [alias]
 	lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
-    pfusch = push --force-with-lease
+	pfusch = push --force-with-lease
 
 [push]
 	default = simple
 
 [diff]
 	noprefix = true
-    # external = difft --background light --display inline
-    colorMoved = default
-
+	# external = difft --background light --display inline
+	colorMoved = default
 
 [delta]
-    line-numbers = true
-    navigate = true    # use n and N to move between diff sections
-    hyperlinks = false
-    # this file link format doesn't work, but at least it doesn't
-    # open a weird editor. would need to set it up to open a terminal
-    # with nvim
-    # https://dandavison.github.io/delta/grep.html#grep
-    hyperlinks-file-link-format = "file://{path}:{line}"
-    # side-by-side = true
+	line-numbers = true
+	navigate = true    # use n and N to move between diff sections
+	hyperlinks = false
+	# this file link format doesn't work, but at least it doesn't
+	# open a weird editor. would need to set it up to open a terminal
+	# with nvim
+	# https://dandavison.github.io/delta/grep.html#grep
+	hyperlinks-file-link-format = "file://{path}:{line}"
+	# side-by-side = true
 #
-     max-line-length = 0 # stop delta from truncating very long lines before they reach the pager
-     pager = "less -R -X -z-4 -+S" # override line chomping (-S)
+	 max-line-length = 0 # stop delta from truncating very long lines before they reach the pager
+	 pager = "less -R -X -z-4 -+S" # override line chomping (-S)
 
 
 [interactive]
-    diffFilter = delta --color-only
+	diffFilter = delta --color-only
 
 [rebase]
 	autosquash = true
@@ -46,24 +46,13 @@
 
 [init]
 	defaultBranch = main
-[gui]
-	recentrepo = /home/totycro/git/git-test
-[diff "jupyternotebook"]
-	command = git-nbdiffdriver diff
-[merge "jupyternotebook"]
-	driver = git-nbmergedriver merge %O %A %B %L %P
-	name = jupyter notebook merge driver
-[difftool "nbdime"]
-	cmd = git-nbdifftool diff \"$LOCAL\" \"$REMOTE\" \"$BASE\"
-# [difftool] prompt = false
-[mergetool "nbdime"]
-	cmd = git-nbmergetool merge \"$BASE\" \"$LOCAL\" \"$REMOTE\" \"$MERGED\"
+
 [mergetool]
 	prompt = false
 [pull]
 	rebase = true
 [merge]
-    conflictstyle = diff3
+	conflictstyle = diff3
 [branch]
 	sort = committerdate
 [commit]
