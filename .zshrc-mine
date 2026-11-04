@@ -23,6 +23,11 @@ alias gfp="if ! ssh-add -l &>/dev/null ; then eval \$(ssh-agent) ; ssh-add ; fi;
 
 alias aivm="(cd ~/git && vagrant ssh)"
 
+function mermaid-view() {
+    cat | mmdc -i - -o - -e png -q | display png:-
+    # not sure why really need cat. it will paste everything on ctrl-d, not newline
+}
+
 function kb-cycle() {
     set -x
     kb delete -f $1
@@ -459,7 +464,7 @@ alias sudo="nocorrect sudo" # http://unix.stackexchange.com/questions/34390/zsh-
 alias sl="ls"
 
 alias sp="sudo pacman"
-alias sps="sudo pacman -Ss"
+alias sps="pacman -Ss"
 
 alias pdflatex="pdflatex -file-line-error"
 
@@ -519,7 +524,7 @@ alias -g rn=really_nice
 alias -g nice2=really_nice
 alias -g really_nice='nice -n 19 ionice -c 3'
 alias mpc_file="mpc --format \"%file%\""
-# alias cal='cal -m'
+alias cal='cal -m'
 
 #alias kdevelop3="export KDEDIRS="$KDEDIRS:/usr" && kbuildsycoca && /usr/kde/3.5/bin/kdevelop"
 #alias kdevelop="echo \"kde-messages are hidden\";kdeinit 2>/dev/null& kbuildsycoca & sleep 1; kdevelop 2>/dev/null"
@@ -623,3 +628,8 @@ export MCFLY_INTERFACE_VIEW=BOTTOM
 eval "$(mcfly init zsh)"
 
 eval "$(zoxide init zsh)"
+
+
+# somehow escape-c is a keybinding for alt-c, which starts fzf-cd-widget
+# :this remoes it in insert mode
+bindkey -M viins -r '^[c'

@@ -79,6 +79,26 @@ return {
           buf_set_option('omnifunc', 'v:lua.vim.lsp.omnifunc')
         end
 
+        -- automatically add src to path for python projects (is there a better way?)
+        vim.lsp.config("pylsp", {
+            on_init = function(client)
+                local root = client.config.root_dir
+                if not root then return end
+
+                client.settings = vim.tbl_deep_extend("force", client.settings, {
+                    pylsp = {
+                        plugins = {
+                            jedi = { extra_paths = { root .. "/src" } },
+                        },
+                    },
+                })
+                client.config.settings = client.settings
+                client:notify("workspace/didChangeConfiguration", {
+                    settings = client.settings,
+                })
+            end,
+        })
+
 
         --local global_capabilities = vim.lsp.protocol.make_client_capabilities()
         --global_capabilities.textDocument.completion.completionItem.snippetSupport = true

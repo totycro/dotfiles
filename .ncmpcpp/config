@@ -565,4 +565,5 @@ ask_for_locked_screen_width_part = no
 
 user_interface = classic
 
-lyrics_fetchers = musixmatch, sing365, metrolyrics, jahlyrics, plyrics, tekstowo, zeneszoveg, internet
+# lyrics_fetchers = musixmatch, sing365, metrolyrics, jahlyrics, plyrics, tekstowo, zeneszoveg, internet
+lyrics_fetchers = tekstowo, genius, plyrics, jahlyrics, zeneszoveg.
