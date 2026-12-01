@@ -553,7 +553,6 @@ space_add_mode = always_add
 
 
 follow_now_playing_lyrics = yes
-fetch_lyrics_for_current_song_in_background = yes
 
 ask_before_clearing_playlists = yes
 
@@ -566,4 +565,8 @@ ask_for_locked_screen_width_part = no
 user_interface = classic
 
 # lyrics_fetchers = musixmatch, sing365, metrolyrics, jahlyrics, plyrics, tekstowo, zeneszoveg, internet
-lyrics_fetchers = tekstowo, genius, plyrics, jahlyrics, zeneszoveg.
+# lyrics_fetchers = tekstowo, genius, plyrics, jahlyrics, zeneszoveg.
+lyrics_fetchers = tags, tekstowo, genius, plyrics, justsomelyrics, jahlyrics, zeneszoveg, internet
+
+execute_on_song_change = "/home/totycro/bin/ncmpcpp-lrclib >/tmp/ncmpcpp-lrclib.log 2>&1 &"
+fetch_lyrics_for_current_song_in_background = no

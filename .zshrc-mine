@@ -8,6 +8,7 @@ export PATH="${PATH}:/home/totycro/bin"  # compatibility between different users
 export MAVEN_OPTS="-Xmx1024M -Xss128M -XX:MaxPermSize=1024M -XX:+CMSClassUnloadingEnabled -XX:-UseGCOverheadLimit"
 
 alias pav=pavucontrol
+alias ok=okular
 
 export FLUX_FORWARD_NAMESPACE=flux
 
@@ -633,3 +634,8 @@ eval "$(zoxide init zsh)"
 # somehow escape-c is a keybinding for alt-c, which starts fzf-cd-widget
 # :this remoes it in insert mode
 bindkey -M viins -r '^[c'
+
+
+
+# don't expand "cd git" to "cd ~git" and expand to the git user's home, which is /
+unsetopt CDABLE_VARS

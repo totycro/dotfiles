@@ -1,6 +1,6 @@
 [Desktop Entry]
-Exec=/home/totycro/bin/dispatch_to_some_player.sh vol +4
-Name=
+Exec=/home/totycro/bin/dispatch_to_some_player.sh vol +5
+Name=vol +5
 NoDisplay=true
 StartupNotify=false
 Type=Application
